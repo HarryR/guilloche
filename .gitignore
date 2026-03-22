@@ -1,0 +1,5 @@
+*.eps
+old
+__pycache__
+guilloche
+
